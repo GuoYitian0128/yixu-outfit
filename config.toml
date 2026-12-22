@@ -1,0 +1,14 @@
+# Streamlit 主题配置：纯白背景 + 品牌红点缀
+[theme]
+base = "light"
+primaryColor = "#FF2442"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FAFAFA"
+textColor = "#222222"
+borderColor = "#EFEFEF"
+baseRadius = "0.6rem"
+buttonRadius = "0.6rem"
+
+[browser]
+# 关闭使用统计上报，避免运行时向 Streamlit 发送遥测数据
+gatherUsageStats = false
